@@ -1,16 +1,15 @@
-# finger-checkup
+# Finger Checkup
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Output](https://img.shields.io/badge/output-entry.txt-lightgrey)
-
-A small Python program that writes a single line of text to `entry.txt` in the
-output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` by default). The write is
-atomic, the file is verified after writing, and repeated runs produce identical
-bytes.
+Finger Checkup saves a houseplant's brief verdict about its keeper in `entry.txt`. The program checks the sentence before writing it and reads the finished file back to confirm that it was stored correctly.
 
 ## Run
 
 ```sh
 python3 main.py
 ```
+
+Set `MAKEFUN_OUTPUT_DIR` to choose the destination folder. When the variable is unset, the entry is written to `/output/entry.txt`.
+
+## License
+
+See `LICENSE` for the license terms.
